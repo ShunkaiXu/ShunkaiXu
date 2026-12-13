@@ -49,7 +49,7 @@ I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, le
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/interests-dark.svg">
-  <img width="100%" alt="Interests: computational economics, Formula 1, football, algorithms, cello" src="assets/interests-light.svg">
+  <img width="100%" alt="Interests: robotics, computer vision, Formula 1, football, algorithms, cello" src="assets/interests-light.svg">
 </picture>
 
 <br/><br/>
