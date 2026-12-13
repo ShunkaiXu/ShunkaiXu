@@ -13,7 +13,7 @@ I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, le
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img width="100%" alt="Right now: building Kept and Tempo, practising Elgar Op. 85, coding for FTC 32235, next: biophysics" src="assets/now-light.svg">
+  <img width="100%" alt="Right now: building Kept, practising Elgar Op. 85, coding for FTC 32235, next: biophysics" src="assets/now-light.svg">
 </picture>
 
 <br/><br/>
@@ -40,7 +40,6 @@ I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, le
 | | | |
 |---|---|---|
 | **Kept** | A privacy-first journal for iPhone. SwiftUI, SwiftData, HealthKit, widgets, Apple Watch, App Intents. | In progress |
-| **Tempo** | A focus timer for iPhone. [Try the web version →](https://shunkaixu.com/projects#tempo) | In progress |
 | **[shunkaixu.com](https://github.com/ShunkaiXu/shunkaixu.com)** | My site. Astro, three.js, Web Audio. A cello that plays Bach, and dividers you can pluck. | Live |
 | **Card-counting trainer** | Practise blackjack counts against the clock. | In progress |
 | **Hold'em simulator** | Plays out thousands of poker hands to estimate equity. | In progress |
