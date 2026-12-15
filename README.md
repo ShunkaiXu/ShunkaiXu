@@ -13,7 +13,7 @@ I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, le
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img width="100%" alt="Right now: building Kept, practising Elgar Op. 85, coding for FTC 32235, next: biophysics" src="assets/now-light.svg">
+  <img width="100%" alt="Right now: building Kept, practising Schubert's Arpeggione Sonata, coding for FTC 32235, next: biophysics" src="assets/now-light.svg">
 </picture>
 
 <br/><br/>
