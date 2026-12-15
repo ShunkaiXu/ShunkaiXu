@@ -7,13 +7,13 @@
 
 <br/>
 
-I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, lead programming for FIRST Tech Challenge team **32235 PomeloTech**, and have played the cello for six years. Next I want to study biophysics, or something close to it.
+I'm Shunkai, a high school student in Shanghai. I build iPhone apps in Swift, lead programming for FIRST Tech Challenge team **32235 PomeloTech**, and have played the cello for six years.
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img width="100%" alt="Right now: building Kept, practising Schubert's Arpeggione Sonata, coding for FTC 32235, next: biophysics" src="assets/now-light.svg">
+  <img width="100%" alt="Right now: building Kept, practising Schubert's Arpeggione Sonata, coding for FTC 32235, studying IGCSE, then IB" src="assets/now-light.svg">
 </picture>
 
 <br/><br/>
